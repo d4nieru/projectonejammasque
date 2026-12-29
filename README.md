@@ -22,4 +22,4 @@ Particule maker, Spell maker
 Game Developer (Development of boss mechanics and management of its AI, Boss Fight), Unity Integration
 
 ## Daniel Leal Furtado
-Game Developer (Player Mouvement, Stamina and Mana Gestion, Use Spell etc...)
+Game Developer (Player Mouvement, Stamina and Mana Gestion, Use Spell etc...), Unity Integration
