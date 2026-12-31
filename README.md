@@ -19,7 +19,7 @@ Animation, Rig
 Particule maker, Spell maker
 
 ## Rayan ECHRIF
-Game Developer (Development of boss mechanics and management of its AI, Boss Fight), Unity Integration
+Game Developer (Development of boss mechanics and management of its AI, Boss Fight), Unreal Integration
 
 ## Daniel Leal Furtado
-Game Developer (Player Mouvement, Stamina and Mana Gestion, Use Spell etc...), Unity Integration
+Game Developer (Player Mouvement, Stamina and Mana Gestion, Use Spell etc...), Unreal Integration
